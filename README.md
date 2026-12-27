@@ -10,6 +10,7 @@ HTML
 CSS
 Learning JS
 Batch
+Learning Tailwind CSS
 Git
 VS Code
 Github
