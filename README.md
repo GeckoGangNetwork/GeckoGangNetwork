@@ -6,13 +6,13 @@
 
 ## Languages/Tools I Use
 
-HTML
-CSS
-Learning JS
-Batch
-Learning Tailwind CSS
-Git
-VS Code
-Github
-Gitlab
-Cloudflare
+- HTML
+- CSS
+- Learning JS
+- Batch
+- Learning Tailwind CSS
+- Git
+- VS Code
+- Github
+- Gitlab
+- Cloudflare
